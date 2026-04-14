@@ -1,0 +1,4 @@
+4. 객체지향 프로그래밍 (OO Programming)
+
+-객체지향 프로그래밍(Object-Oriented Programming)은 객체 단위로 프로그램을 구성하여 재사용성과 유지보수성을 높이는 방식이다.
+객체 중심으로 동작하는 것이 특징이며, Date, window, document와 같은 객체가 활용된다.
